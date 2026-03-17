@@ -27,7 +27,7 @@ export default function Layout() {
             <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
               <Download className="w-5 h-5 text-white" />
             </div>
-            <span className="font-semibold text-lg tracking-tight">iTools Clone</span>
+            <span className="font-semibold text-lg tracking-tight">NT Tools</span>
           </div>
           <button 
             className="ml-auto lg:hidden text-zinc-500 hover:text-zinc-700"
@@ -73,7 +73,7 @@ export default function Layout() {
           >
             <Menu className="w-6 h-6" />
           </button>
-          <span className="ml-4 font-semibold text-lg tracking-tight">iTools Clone</span>
+          <span className="ml-4 font-semibold text-lg tracking-tight">NT Tools</span>
         </header>
 
         <main className="flex-1 overflow-auto">
