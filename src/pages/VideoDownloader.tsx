@@ -36,6 +36,9 @@ export default function VideoDownloader() {
         data = JSON.parse(text);
       } catch (e) {
         console.error('Raw response:', text);
+        if (text.includes('<!DOCTYPE html>') || text.includes('<html')) {
+          throw new Error(`Lỗi máy chủ (${response.status}): Trang không tìm thấy hoặc lỗi cấu hình (404 Not Found).`);
+        }
         throw new Error(`Lỗi máy chủ (${response.status}): Phản hồi không hợp lệ. Chi tiết: ${text.substring(0, 100)}`);
       }
 
